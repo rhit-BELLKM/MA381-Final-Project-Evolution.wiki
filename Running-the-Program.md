@@ -1,5 +1,3 @@
-# Cloning and Running the MA381-Final-Project-Evolution Repository
-
 ## Prerequisites
 A computer with internet access
 [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) installed
