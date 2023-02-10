@@ -1,4 +1,4 @@
-### Cloning and Running the MA381-Final-Project-Evolution Repository
+# Cloning and Running the MA381-Final-Project-Evolution Repository
 
 ## Prerequisites
 A computer with internet access
