@@ -9,11 +9,11 @@ In a genetic algorithm, the parent organisms with higher fitness levels are more
 
 As you can see, when the program is first started, the graph is empty and we are on the first generation. However, if I were to progress the generation further, it would illustrate how the fitness of the offspring increases depending on the fitness of the parent (as we have haploid reproduction implemented thus far) and the mutation rate, which can randomly change from generation to generation. 
 
-## Graph w/ Default Mutation Rate - 0.1
+## Graph w/ Default Mutation Rate
 ![image](https://user-images.githubusercontent.com/75048971/218197652-664dc76e-3fc7-475e-a828-5a1fe1ede403.png)
 ![image](https://user-images.githubusercontent.com/75048971/218197695-c04580a9-c1c1-4284-afcf-328d38f730dd.png)
 
-## Graph w/ Increased Mutation Rate - 0.75
+## Graph w/ Increased Mutation Rate
 ![image](https://user-images.githubusercontent.com/75048971/218197508-dec19004-5408-4f9d-a847-a4f5401d18c8.png)
 ![image](https://user-images.githubusercontent.com/75048971/218197562-c82df9b5-5e6d-4cf7-aa93-38b50b56406c.png)
 
