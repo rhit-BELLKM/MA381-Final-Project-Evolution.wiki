@@ -1,0 +1,14 @@
+# Does the reproduction work by haploid or diploid? 
+The reproduction in our model used a haploid mechanism, where the fitness of the offspring is equal to the parent’s fitness. In biology, haploid cells contain one set of chromosomes that are formed by the process of meiosis. This reproduction method uses one parent, where the fitness level of that parent is the same as that passed onto the offspring. In our model, “self” refers to the current organism “object,” and “organism” refers to the new organism that is created via haploid reproduction. The new organism then overrides and becomes the new “self” after running the reproduction method. 
+
+# What is the constant generation length? 
+The generation length is constantly the lifespan of one organism. The organism dies after reproduction, leaving their lifespan to be that of the organism before haploid reproduction takes place. One new organism is created every time reproduction occurs with the same fitness level as the parent. 
+
+# Do the parents die when they reproduce? 
+In our model, the parent dies after haploid reproduction. This is to allow the model to run reproduction one at a time instead of constant reproduction by the same parent. This allows for more diversity in the fitness level of offspring in our model. 
+
+# How is fitness inherited? 
+The fitness of the offspring is generally positively correlated with the fitness of the parents. The parent undergoes haploid reproduction, producing one offspring that inherits the same fitness level as that of the parent. In our model, each organism that is produced by haploid reproduction undergoes a mutation method that generates a random mutation level in the organism. The user is able to change the mutation rate in the front end. This allows the randomly generated mutation level to vary at higher or lower intervals depending on the mutation rate. This indicates that although the organism receives the same base fitness level as the parent, mutations can occur that will alter the organism’s fitness level. 
+
+# What are the ways in which higher fitness leads to more offspring? 
+The correlation between higher fitness levels and more offspring is that organisms with higher fitness levels tend to reproduce more regularly than organisms with lower fitness levels. Although the mutations are on average deleterious, signifying that the average fitness of the offspring is less than that of the parent, over time the fitness level trends will increase, signifying that the organisms find a way to improve their fitness level. This is seen today in the common theories of evolution, as organisms are able to adapt to their surroundings in order to increase their chances of survival. 
